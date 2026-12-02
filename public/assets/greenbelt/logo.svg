@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 84" role="img" aria-labelledby="brand">
+  <title id="brand">GreenBelt.com</title>
+  <rect width="348" height="84" rx="8" fill="#fff"/>
+  <rect x="8" y="10" width="64" height="64" rx="12" fill="#123b2b"/>
+  <path d="M25 42h30v18H25zM33 42v-7a7 7 0 0 1 14 0v7" fill="none" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M40 23c4-7 13-7 17-6-2 8-9 11-17 6Z" fill="#f3a24e"/>
+  <text x="85" y="54" fill="#123b2b" font-family="Arial,sans-serif" font-size="43" font-weight="700" letter-spacing="-2">GreenBelt<tspan fill="#a95014" font-size="24" letter-spacing="-1">.com</tspan></text>
+</svg>

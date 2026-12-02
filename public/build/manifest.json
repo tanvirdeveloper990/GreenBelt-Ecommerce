@@ -1,0 +1,144 @@
+{
+  "_PageRenderer-BTDX-AwJ.js": {
+    "file": "assets/PageRenderer-BTDX-AwJ.js",
+    "name": "PageRenderer",
+    "imports": [
+      "_storefrontContext-lDGF3Hvg.js",
+      "_quote-BwUQ6CP0.js",
+      "_sparkles-DbloBu_e.js"
+    ]
+  },
+  "_Profile-BMT9lzYC.js": {
+    "file": "assets/Profile-BMT9lzYC.js",
+    "name": "Profile",
+    "imports": [
+      "_storefrontContext-lDGF3Hvg.js"
+    ],
+    "css": [
+      "assets/Profile-UlSrkpQ9.css"
+    ]
+  },
+  "_Profile-UlSrkpQ9.css": {
+    "file": "assets/Profile-UlSrkpQ9.css",
+    "src": "_Profile-UlSrkpQ9.css"
+  },
+  "_quote-BwUQ6CP0.js": {
+    "file": "assets/quote-BwUQ6CP0.js",
+    "name": "quote",
+    "imports": [
+      "_storefrontContext-lDGF3Hvg.js"
+    ]
+  },
+  "_share-2-Cb15EfLF.js": {
+    "file": "assets/share-2-Cb15EfLF.js",
+    "name": "share-2",
+    "imports": [
+      "_storefrontContext-lDGF3Hvg.js"
+    ]
+  },
+  "_sparkles-DbloBu_e.js": {
+    "file": "assets/sparkles-DbloBu_e.js",
+    "name": "sparkles",
+    "imports": [
+      "_storefrontContext-lDGF3Hvg.js"
+    ]
+  },
+  "_storefrontContext-W1fTvG6q.css": {
+    "file": "assets/storefrontContext-W1fTvG6q.css",
+    "src": "_storefrontContext-W1fTvG6q.css"
+  },
+  "_storefrontContext-lDGF3Hvg.js": {
+    "file": "assets/storefrontContext-lDGF3Hvg.js",
+    "name": "storefrontContext",
+    "css": [
+      "assets/storefrontContext-W1fTvG6q.css"
+    ]
+  },
+  "node_modules/summernote/dist/font/summernote.eot": {
+    "file": "assets/summernote-jt9apK1s.eot",
+    "src": "node_modules/summernote/dist/font/summernote.eot"
+  },
+  "node_modules/summernote/dist/font/summernote.ttf": {
+    "file": "assets/summernote-BDPkqvsB.ttf",
+    "src": "node_modules/summernote/dist/font/summernote.ttf"
+  },
+  "node_modules/summernote/dist/font/summernote.woff": {
+    "file": "assets/summernote-MGhHcnpK.woff",
+    "src": "node_modules/summernote/dist/font/summernote.woff"
+  },
+  "node_modules/summernote/dist/font/summernote.woff2": {
+    "file": "assets/summernote-tk6LuLER.woff2",
+    "src": "node_modules/summernote/dist/font/summernote.woff2"
+  },
+  "resources/js/Pages/LandingPageEditor.vue": {
+    "file": "assets/LandingPageEditor-BgpCbX1-.js",
+    "name": "LandingPageEditor",
+    "src": "resources/js/Pages/LandingPageEditor.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_storefrontContext-lDGF3Hvg.js",
+      "_PageRenderer-BTDX-AwJ.js",
+      "resources/js/app.js",
+      "_Profile-BMT9lzYC.js",
+      "_sparkles-DbloBu_e.js",
+      "_share-2-Cb15EfLF.js",
+      "_quote-BwUQ6CP0.js"
+    ],
+    "css": [
+      "assets/LandingPageEditor-DNQa2aRv.css"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-CdhTRupW.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "imports": [
+      "_storefrontContext-lDGF3Hvg.js",
+      "_Profile-BMT9lzYC.js",
+      "_sparkles-DbloBu_e.js"
+    ],
+    "dynamicImports": [
+      "resources/js/Pages/LandingPageEditor.vue"
+    ],
+    "css": [
+      "assets/app-lVdyZELr.css"
+    ],
+    "assets": [
+      "assets/summernote-jt9apK1s.eot",
+      "assets/summernote-tk6LuLER.woff2",
+      "assets/summernote-MGhHcnpK.woff",
+      "assets/summernote-BDPkqvsB.ttf"
+    ]
+  },
+  "resources/js/landing.js": {
+    "file": "assets/landing-DpfA6gsq.js",
+    "name": "landing",
+    "src": "resources/js/landing.js",
+    "isEntry": true,
+    "imports": [
+      "_storefrontContext-lDGF3Hvg.js",
+      "_PageRenderer-BTDX-AwJ.js",
+      "_quote-BwUQ6CP0.js",
+      "_sparkles-DbloBu_e.js"
+    ],
+    "css": [
+      "assets/landing-CjvYbxEW.css"
+    ]
+  },
+  "resources/js/storefront.js": {
+    "file": "assets/storefront-BviWH0Gg.js",
+    "name": "storefront",
+    "src": "resources/js/storefront.js",
+    "isEntry": true,
+    "imports": [
+      "_Profile-BMT9lzYC.js",
+      "_storefrontContext-lDGF3Hvg.js",
+      "_quote-BwUQ6CP0.js",
+      "_share-2-Cb15EfLF.js"
+    ],
+    "css": [
+      "assets/storefront-DaCqVZTj.css"
+    ]
+  }
+}
